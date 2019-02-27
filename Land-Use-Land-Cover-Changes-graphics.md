@@ -19,7 +19,15 @@ Once done, the script output give two type of diagrams, Sankey and Tileplot.
 
 As my interest in specially in forest I included in the reference year only all the classes that can be included as forest:
 
-https://github.com/antonellosalis/RScripts/blob/master/Tile2000.png
+![](https://github.com/antonellosalis/RScripts/blob/master/Tile2000.png)
+
+Now I can better see how the LULC is changing, but I found a better way to display it, the Sankey diagram:
+
+![](https://github.com/antonellosalis/RScripts/blob/master/Sankey2000.png) 
+
+It is important to note that here only **relative differences** by classes are displayed, therefore both tropical forest types in the diagram are 100%.
+
+An upgraded version of the diagram will show the Area in hectares.
 
 
 

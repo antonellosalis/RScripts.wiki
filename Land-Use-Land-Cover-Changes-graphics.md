@@ -29,6 +29,7 @@ Now I can better see how the LULC is changing, it clearly seems that the Subsist
 ![](https://github.com/antonellosalis/RScripts/blob/master/Sankey2000.png) 
 
 It is important to note that here only **relative percentages** by classes are displayed, therefore both tropical forest types in the diagram are 100%.
+I suggest to show no more than 2/4 classes in the first column, in order to keep clarity.
 
 Is it clear that this visualization can be further improved by better aggregating the classes, but I think that is an acceptable starting point.
 

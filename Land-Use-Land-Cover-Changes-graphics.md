@@ -16,14 +16,14 @@ Now, if in the LULC2 the changes are very few (in hectares) this will be display
 The script therefore remove all the stable LULC and then organize the dataset in percentages.
 
 Once done, the script output give two type of diagrams, Sankey and Tileplot.
-### # Tileplot
+### Tileplot
 ![Tileplot](https://github.com/antonellosalis/RScripts/blob/master/Tileall2000.png)
 **Caption:** How to read this graphic: In the x axis the reference year (1990) in the y axis the year used to analyse the changes (2000). The graphic respond to this question: "How each LULC changed between 1990 and 2000?"
 
 As my interest is specially in Forest LULC I included in the reference year only all the classes that can be included as forest:
 
 ![](https://github.com/antonellosalis/RScripts/blob/master/Tile2000.png)
-
+### Sankey diagram
 Now I can better see how the LULC is changing, it clearly seems that the Subsistence Farmland is somehow "devouring" all the LULC. but I found a better way to display it, the Sankey diagram:
 
 ![](https://github.com/antonellosalis/RScripts/blob/master/Sankey2000.png) 
